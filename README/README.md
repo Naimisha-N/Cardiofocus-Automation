@@ -1,3 +1,6 @@
+#CardioFocus Automation Assignment
+This repository contains UI and API automation scripts for validating device status in the cardiofocus Device Portal.
+
 CardioFocus Automation Assignment:
 This project demonstrates automation for validating the CardioFocus Device Portal using both UI and API automation.
 The tests written verify that the device status displayed in the UI matches expected values and API responses.
