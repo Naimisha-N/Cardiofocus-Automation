@@ -1,0 +1,7 @@
+BASE_URL="https://portal.cardiofocus.com"
+API_BASE = "https://portal.cardiofocus.com"
+USERNAME = "test_user"
+PASSWORD = "test_password"
+API_TOKEN = "your_api_token_here"
+DEVICE_ID = "D-1001"
+EXPECTED_STATUS = "ACTIVE"
